@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Doctor Voice Call</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Doctor Patient Voice Call</h1>
+
+        <input
+            type="text"
+            id="roomInput"
+            placeholder="Enter Room ID"
+        >
+
+        <button onclick="joinRoom()">
+            Join Room
+        </button> <button onclick="startCall()">
+            Start Voice Call
+        </button>
+
+        <h3 id="status">Not Connected</h3>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
